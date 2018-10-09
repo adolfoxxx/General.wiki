@@ -9,3 +9,4 @@ https://github.com/integrations/slack#requirements
 * Open Github App in Slack
 * Sign In
 * Subscribe to Repository
+/github subscribe https://github.com/adolfoxxx/General
